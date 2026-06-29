@@ -1,0 +1,47 @@
+# ===========================
+# Environment & Secrets
+# ===========================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ===========================
+# Java / Maven (Backend)
+# ===========================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+!backend/.mvn/wrapper/maven-wrapper.properties
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# ===========================
+# Node / Vite (Frontend)
+# ===========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.vercel/
+
+# ===========================
+# IDE & OS
+# ===========================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Scratch / Test files (root)
+# ===========================
+leetcode_lb.json
+leetcode_resp.json
+response.json
+test_browser.js
+test_integration.js
+test_limit.js
